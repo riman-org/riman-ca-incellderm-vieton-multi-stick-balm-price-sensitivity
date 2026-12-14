@@ -863,5 +863,9 @@
       ],
       "conclusion": "L'évaluation empirique du Vieton Multi Stick Balm d'INCELLDERM au Canada révèle un produit avec de fortes performances mécaniques mais faisant face à des obstacles sensoriels et logistiques. Alors que le format bâtonnet excelle en facilité d'application (Top-2-Box 91 %), la texture cireuse nécessite un raffinement pour un confort optimal dans la sécheresse subarctique. Le principal défi pour augmenter les revenus n'est pas la qualité du produit, mais l'accessibilité ; puisque 99 % des utilisateurs citent la disponibilité limitée comme une barrière, étendre la présence physique ou numérique simplifiée est urgent. De plus, combler le fossé de confiance concernant les affirmations sur l'« Acide Hyaluronique 8 couches » grâce à des consultations personnalisées peut augmenter considérablement le taux de conversion des achats uniques vers des lots rituels à haute valeur, s'alignant avec le plafond de prix de 75 % observé sur le marché."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
